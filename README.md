@@ -24,11 +24,15 @@ support.
 
 ## Install and uninstall
 
+Before installing, review the [third-party licenses and source downloads for Rampartis 1.0.1](THIRD_PARTY_NOTICES.md).
+
 Download the Windows x64 installer from the [official Releases page](https://github.com/Rari-One/Rampartis/releases) and run it under the Windows account that will use Rampartis. The installer is digitally signed; release checksums are provided for verification. If Microsoft Edge WebView2 is missing, the installer may download it from Microsoft.
 
 To uninstall, close Rampartis and use **Windows Settings → Apps → Installed apps**. Leave the optional app-data deletion checkbox unchecked if you want to retain settings and schedule history. Backup repositories are stored independently of the application.
 
 ## Updates
+
+If you’re updating from Settings, you can read the [1.0.1 notices and source downloads](THIRD_PARTY_NOTICES.md) before you choose **Install update…**. The [1.0.0 notices](https://github.com/Rari-One/Rampartis/blob/286e6aae8734b45ba7b199eb3fcfc69f7c303b5f/THIRD_PARTY_NOTICES.md) remain available.
 
 Check for updates from **Settings**. Checks are manual, and downloading and installing an update require separate approval. Update checks and approved downloads contact GitHub; see the [Privacy Notice](PRIVACY.md).
 
